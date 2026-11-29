@@ -1,0 +1,7 @@
+/* Keep editorial navigation separate from the fixed-width logo. */
+.paes-highlight{background:#060d17;color:#fff;padding:1.1rem 1rem}
+.paes-highlight .container{display:flex;align-items:baseline;gap:.45rem 1rem;flex-wrap:wrap}
+.paes-highlight p{margin:0;color:#d9adb5;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase}
+.paes-highlight a{color:#fff;text-decoration:underline;text-underline-offset:.2em}
+.paes-highlight a:focus-visible{outline:2px solid #d9adb5;outline-offset:4px}
+.paes-highlight span{color:#e0e4ee;font-weight:400;font-size:.95rem}

@@ -1,30 +1,29 @@
-:root{--ink:#21152d;--muted:#534660;--purple:#651891;--purple-deep:#54206e;--line:#ded5e6;--tint:#f6effa;--yellow:#ffd965;--page:#fffcff}
+:root{--space:#060d17;--ink:#060d17;--muted:#424d6f;--accent:#424d6f;--blueberry:#6f7fb0;--line:#d9dfea;--tint:#f0f2f8;--salmon:#d9adb5;--page:#fff}
 *{box-sizing:border-box}
-body{margin:0;background:var(--page);color:var(--ink);font:1rem/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-a{color:var(--purple-deep);text-decoration-thickness:.09em;text-underline-offset:.16em}
+body{margin:0;background:var(--page);color:var(--ink);font:1rem/1.65 "Poppins",system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:var(--accent);text-decoration-thickness:.09em;text-underline-offset:.16em}
 a:hover{text-decoration-thickness:.16em}
-a:focus-visible{outline:3px solid var(--purple);outline-offset:4px}
+a:focus-visible{outline:3px solid var(--blueberry);outline-offset:4px}
 .wrap{width:min(100% - 2rem,63rem);margin-inline:auto}
 .readable{max-width:45rem}
 .skip{position:absolute;top:.5rem;left:.5rem;transform:translateY(-160%);background:#fff;padding:.4rem .7rem;z-index:3}
 .skip:focus{transform:none}
-.mast{border-bottom:1px solid var(--line);background:#fff}
-.nav,.navlinks{display:flex;align-items:center;gap:clamp(.55rem,3vw,1.5rem);flex-wrap:wrap}
+.mast{border-bottom:1px solid #37415c;background:var(--space)}
+.nav,.navlinks{display:flex;align-items:center;gap:clamp(.55rem,3vw,1.5rem)}
 .nav{justify-content:space-between;padding:.8rem 0;min-height:4rem}
-.nav a{color:var(--ink)}
-.brand{font-size:1.5rem;font-weight:850;letter-spacing:-.065em;text-decoration:none}
-.brand span{color:var(--purple)}
-.navlinks{font-size:.9rem;font-weight:650}
-.intro{background:var(--tint);border-bottom:1px solid var(--line);padding:clamp(2rem,7vw,5rem) 0}
-.kicker,.tag{font-weight:800;font-size:.77rem;letter-spacing:.09em;text-transform:uppercase;color:var(--purple-deep);margin:0 0 .8rem}
-h1{font-size:clamp(2rem,6vw,4rem);line-height:1.03;letter-spacing:-.052em;margin:0;max-width:17ch}
+.nav a{color:#fff;text-decoration:none}.nav a:hover{text-decoration:underline}
+.brand{font-size:1.25rem;font-weight:500;letter-spacing:.05em;flex-shrink:0}
+.navlinks{font-size:.9rem;font-weight:600}
+.intro{background:var(--space);color:#fff;border-bottom:1px solid var(--line);padding:clamp(2rem,7vw,5rem) 0}.intro .kicker{color:var(--salmon)}.intro .bajada{color:#e0e4ee}.series-link{display:inline-block;color:#e0e4ee;font-size:.85rem;margin-bottom:1rem}
+.kicker,.tag{font-weight:700;font-size:.77rem;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 .8rem}
+h1{font-size:clamp(2rem,6vw,4rem);line-height:1.03;letter-spacing:-.035em;margin:0;max-width:17ch}
 .bajada{font-size:clamp(1.08rem,2.4vw,1.32rem);line-height:1.45;color:var(--muted);margin:1.1rem 0 0;max-width:36rem}
 .content{padding-block:2rem 3rem}
 .content h2{line-height:1.22;letter-spacing:-.025em;margin-top:2rem}
 .byline,.sources{font-size:.91rem;color:var(--muted)}
 .byline{margin:0 0 1.4rem}
-.callout,.note{background:var(--tint);border-inline-start:.28rem solid var(--purple);padding:.8rem 1rem;border-radius:.28rem}
-.callout{margin:0 0 1.2rem;border-inline-start-color:#a76b00}
+.callout,.note{background:var(--tint);border-inline-start:.28rem solid var(--blueberry);padding:.8rem 1rem;border-radius:.28rem}
+.callout{margin:0 0 1.2rem;border-inline-start-color:var(--salmon)}
 .cards{display:grid;grid-template-columns:1fr;gap:.9rem;list-style:none;margin:0;padding:0}
 .card{border:1px solid var(--line);border-radius:.65rem;padding:1.15rem 1.2rem;background:#fff}
 .card h2{margin:0;font-size:1.4rem}
@@ -34,8 +33,8 @@ caption{text-align:left;color:var(--muted);font-size:.9rem;padding-bottom:.5rem}
 th,td{padding:.6rem .45rem;border-bottom:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums}
 th:first-child{text-align:left}
 thead{background:var(--tint)}
-td strong{color:var(--purple-deep)}
-.gloss dt{font-weight:800;margin-top:.8rem}.gloss dd{margin:0 0 .7rem}.check li{margin:.45rem 0}
+td strong{color:var(--accent)}
+.gloss dt{font-weight:700;margin-top:.8rem}.gloss dd{margin:0 0 .7rem}.check li{margin:.45rem 0}
 .related{margin-top:2.5rem;border-top:1px solid var(--line)}
 .related ul{padding-left:1.15rem}
 .foot{background:var(--tint);border-top:1px solid var(--line);padding:1.2rem 0;font-size:.91rem}
